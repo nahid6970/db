@@ -170491,6 +170491,20 @@
             },
             {
                 "season_number": 2027,
+                "episode_number": 2,
+                "title": "Elimination Chamber 2027 - Prudential Center in Newark, NJ",
+                "air_date": "2027-02-27",
+                "airtime": "23:00",
+                "air_datetime": "2027-02-27T17:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3839143,
+                "id": 932,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2027,
                 "episode_number": 1,
                 "title": "Royal Rumble 2027 - State Farm Arena in Glendale, AZ",
                 "air_date": "2027-02-06",
@@ -170508,8 +170522,8 @@
                 "episode_number": 13,
                 "title": "Wrestlepalooza 2026 - RAC Arena in Perth, Australia",
                 "air_date": "2026-12-12",
-                "airtime": "23:00",
-                "air_datetime": "2026-12-12T17:00:00+00:00",
+                "airtime": "18:00",
+                "air_datetime": "2026-12-12T12:00:00+00:00",
                 "overview": "",
                 "still_image": "",
                 "tvmaze_episode_id": 3717629,
@@ -170654,20 +170668,6 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3440532,
                 "id": 460,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 2026,
-                "episode_number": 2,
-                "title": "Elimination Chamber 2026 - United Center in Chicago, IL",
-                "air_date": "2026-02-28",
-                "airtime": "06:00",
-                "air_datetime": "2026-03-01T00:00:00+00:00",
-                "overview": "Men's Elimination Chamber: Cody Rhodes vs. Randy Orton vs. LA Knight vs. Trick Williams vs. Je'Von Evans vs. Jey Uso.Women's Elimination Chamber: Tiffany Stratton vs. Rhea Ripley vs. Alexa Bliss vs. Asuka vs. Kiana James vs. Raquel Rodriguez.World Heavyweight Championship: c. CM Punk vs. Finn Balor.WWE Women's Intercontinental Championship: c. Becky Lynch vs. AJ Lee.",
-                "still_image": "",
-                "tvmaze_episode_id": 3440531,
-                "id": 459,
                 "watched": true,
                 "notify": "seen"
             }
