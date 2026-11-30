@@ -23770,6 +23770,9 @@
           "- contat -> bug -> default\n\n- ❌settng -> techincal -> database structure -> field -> property_account_receivable_id\n\n- user-defined defaults (will show those that i saved with contat -> bug -> default)"
         ],
         [
+          "##Odoo ERP Relational Fields##\n\nHere is a quick guide to understanding Odoo relationship types:\n\n- **Many-to-One (Many2one)**\n  - **Concept:** Many records point to a single record in another model.\n  - **Example:** Many **Tasks** belong to **One Project**.\n\n- **One-to-Many (One2many)**\n  - **Concept:** The reverse of Many-to-One; one record points to multiple records.\n  - **Example:** **One Sales Order** has many **Order Lines**.\n\n- **Many-to-Many (Many2many)**\n  - **Concept:** Multiple records in model A relate to multiple records in model B via an auxiliary table.\n  - **Example:** **Products** have many **Tags**, and **Tags** belong to many **Products**.\n\n- **One-to-One (One2one)**\n  - **Concept:** A strict 1:1 relationship between two records.\n  - **Example:** **User** and their unique **Profile configuration**."
+        ],
+        [
           ""
         ]
       ]
