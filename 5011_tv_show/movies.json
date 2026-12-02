@@ -3963,5 +3963,34 @@
         "status": "Released",
         "watched": false,
         "added_date": "2026-12-02T09:01:11.464656"
+    },
+    {
+        "id": 136,
+        "tmdb_id": 646097,
+        "external_ids": {
+            "tmdb": 646097,
+            "imdb": "tt11301886"
+        },
+        "radarr_id": null,
+        "title": "Rebel Ridge",
+        "year": "2024",
+        "release_date": "2024-08-27",
+        "digital_release_date": "2024-09-05",
+        "category": "Hollywood",
+        "overview": "A former Marine confronts corruption in a small town when local law enforcement unjustly seizes the bag of cash he needs to post his cousin's bail.",
+        "cover_image": "https://image.tmdb.org/t/p/w500/xEt2GSz9z5rSVpIHMiGdtf0czyf.jpg",
+        "directory_path": "",
+        "genres": [
+            "Crime",
+            "Action",
+            "Thriller",
+            "Drama"
+        ],
+        "runtime": 131,
+        "rating": 4,
+        "tmdb_rating": 7.0,
+        "status": "Released",
+        "watched": false,
+        "added_date": "2026-12-02T13:30:28.551547"
     }
 ]
