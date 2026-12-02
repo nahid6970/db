@@ -3935,5 +3935,33 @@
         "status": "Released",
         "watched": true,
         "added_date": "2026-11-26T04:02:13.899919"
+    },
+    {
+        "id": 135,
+        "tmdb_id": 8224,
+        "external_ids": {
+            "tmdb": 8224,
+            "imdb": "tt0134273"
+        },
+        "radarr_id": null,
+        "title": "8MM",
+        "year": "1999",
+        "release_date": "1999-02-26",
+        "digital_release_date": "2016-12-10",
+        "category": "Hollywood",
+        "overview": "A small, seemingly innocuous plastic reel of film leads surveillance specialist Tom Welles down an increasingly dark and frightening path. With the help of the streetwise Max, he relentlessly follows a bizarre trail of evidence to determine the fate of a complete stranger. As his work turns into obsession, he drifts farther and farther away from his wife, family and simple life as a small-town PI.",
+        "cover_image": "https://image.tmdb.org/t/p/w500/mhr9xRpjOBqlBjgDwtiOx6FsLvV.jpg",
+        "directory_path": "",
+        "genres": [
+            "Thriller",
+            "Crime",
+            "Mystery"
+        ],
+        "runtime": 123,
+        "rating": 3,
+        "tmdb_rating": 6.5,
+        "status": "Released",
+        "watched": false,
+        "added_date": "2026-12-02T09:01:11.464656"
     }
 ]
