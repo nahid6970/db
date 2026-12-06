@@ -3993,5 +3993,32 @@
         "status": "Released",
         "watched": false,
         "added_date": "2026-12-02T13:30:28.551547"
+    },
+    {
+        "id": 137,
+        "tmdb_id": 1339713,
+        "external_ids": {
+            "tmdb": 1339713,
+            "imdb": "tt37287335"
+        },
+        "radarr_id": null,
+        "title": "Obsession",
+        "year": "2026",
+        "release_date": "2026-05-13",
+        "digital_release_date": "2026-06-30",
+        "category": "Hollywood",
+        "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "cover_image": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "directory_path": "",
+        "genres": [
+            "Horror",
+            "Thriller"
+        ],
+        "runtime": 109,
+        "rating": 4,
+        "tmdb_rating": 8.2,
+        "status": "Released",
+        "watched": true,
+        "added_date": "2026-12-06T13:58:27.883405"
     }
 ]
