@@ -134028,7 +134028,7 @@
                 "tvmaze_episode_id": 3844118,
                 "id": 40,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134042,7 +134042,7 @@
                 "tvmaze_episode_id": 3844119,
                 "id": 39,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134056,7 +134056,7 @@
                 "tvmaze_episode_id": 3844120,
                 "id": 38,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134070,7 +134070,7 @@
                 "tvmaze_episode_id": 3844234,
                 "id": 37,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134084,7 +134084,7 @@
                 "tvmaze_episode_id": 3844233,
                 "id": 36,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134098,7 +134098,7 @@
                 "tvmaze_episode_id": 3844232,
                 "id": 35,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134112,7 +134112,7 @@
                 "tvmaze_episode_id": 3844231,
                 "id": 34,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 5,
@@ -134126,7 +134126,7 @@
                 "tvmaze_episode_id": 3844230,
                 "id": 33,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 4,
@@ -166616,7 +166616,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1978212,
                 "id": 1,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166630,7 +166630,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1978213,
                 "id": 2,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166644,7 +166644,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1978217,
                 "id": 3,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166658,7 +166658,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1985601,
                 "id": 4,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166672,7 +166672,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1988863,
                 "id": 5,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166686,7 +166686,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1988864,
                 "id": 6,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166700,7 +166700,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 1988865,
                 "id": 7,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -166714,7 +166714,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2005961,
                 "id": 8,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
