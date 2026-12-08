@@ -14872,7 +14872,7 @@
         "title": "Secret Level",
         "year": "2024",
         "overview": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/tXMi6tb1owDAALnFFqnWjjd26if.jpg",
         "directory_path": "",
         "genres": [
             "Animation",
@@ -153107,7 +153107,7 @@
                 "air_date": "2026-12-07",
                 "airtime": "18:00",
                 "air_datetime": "2026-12-07T12:00:00+00:00",
-                "overview": "",
+                "overview": "Stephanie Vaquer and Bayley will take on Raquel Rodriguez and Roxanne Perez tonight on Raw. Vaquer and Bayley have history of teaming up together, as they emerged victorious inside WarGames at Survivor Series. Can they take down The Judgment Day?Sol Ruca came up short when she challenged IYO SKY for the Women's Intercontinental Championship last week. Tonight, she faces Lyra Valkyria, who attacked SKY after their match and has been targeting Ruca for weeks. Which Superstar will come out on top?Intercontinental Champion Ethan Page and Chad Gable will sign their contract for Wrestlepalooza tonight. What chaos can we expect?",
                 "still_image": "",
                 "tvmaze_episode_id": 3717634,
                 "id": 1751,
@@ -153519,20 +153519,6 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3554521,
                 "id": 1722,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 33,
-                "episode_number": 19,
-                "title": "#1720 - Thompson-Boling Arena in Knoxville, TN",
-                "air_date": "2026-05-11",
-                "airtime": "18:00",
-                "air_datetime": "2026-05-11T12:00:00+00:00",
-                "overview": "Tonight, a special Acknowledgment Ceremony is scheduled to take place.\u00a0Will Fatu finally acknowledge The Tribal Chief after his defeat? Or will chaos reign?Who will step up to Oba Femi when The Open Challenge roars on? Find out tonight.",
-                "still_image": "",
-                "tvmaze_episode_id": 3554520,
-                "id": 1721,
                 "watched": true,
                 "notify": "seen"
             }
@@ -156434,7 +156420,7 @@
             "Documentary"
         ],
         "rating": 4,
-        "tmdb_rating": 8.6,
+        "tmdb_rating": 8.7,
         "status": "Ended",
         "episodes": [
             {
@@ -163066,7 +163052,7 @@
             "Mystery"
         ],
         "rating": null,
-        "tmdb_rating": 7.0,
+        "tmdb_rating": 7.1,
         "status": "Ended",
         "episodes": [
             {
@@ -166980,7 +166966,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2245222,
                 "id": 27,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -171217,8 +171203,8 @@
                 "air_date": "2026-12-06",
                 "airtime": "20:15",
                 "air_datetime": "2026-12-06T14:15:00+00:00",
-                "overview": "",
-                "still_image": "",
+                "overview": "Sensing Gohan's desperate burst of Ki, Goku and Vegeta return to Earth! Seeing his target for revenge, Frieza unleashes an overwhelming power that blows away even his own men. At last, the fated battle begins!",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639893.jpg",
                 "tvmaze_episode_id": 3787514,
                 "id": 9,
                 "watched": false,
@@ -171227,7 +171213,7 @@
             {
                 "season_number": 1,
                 "episode_number": 10,
-                "title": "Episode 10",
+                "title": "Gold 'F'",
                 "air_date": "2026-12-13",
                 "airtime": "20:15",
                 "air_datetime": "2026-12-13T14:15:00+00:00",
@@ -171931,7 +171917,7 @@
             "Sci-Fi & Fantasy"
         ],
         "rating": 4,
-        "tmdb_rating": 8.2,
+        "tmdb_rating": 8.1,
         "status": "Continuing",
         "episodes": [
             {
