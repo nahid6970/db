@@ -153563,6 +153563,20 @@
         "status": "Continuing",
         "episodes": [
             {
+                "season_number": 4,
+                "episode_number": 1,
+                "title": "TBA",
+                "air_date": "2027-02-21",
+                "airtime": "08:00",
+                "air_datetime": "2027-02-22T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3855954,
+                "id": 20,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
                 "season_number": 3,
                 "episode_number": 7,
                 "title": "Solaz Del Mar",
@@ -165066,7 +165080,7 @@
             "Mystery"
         ],
         "rating": null,
-        "tmdb_rating": 7.6,
+        "tmdb_rating": 7.5,
         "status": "Continuing",
         "episodes": [
             {
@@ -165170,11 +165184,11 @@
             {
                 "season_number": 1,
                 "episode_number": 8,
-                "title": "Episode 8",
+                "title": "Under and Alone",
                 "air_date": "2026-12-11",
                 "airtime": "18:00",
                 "air_datetime": "2026-12-11T12:00:00+00:00",
-                "overview": "",
+                "overview": "Saga strikes a dangerous deal with Jurek, while Ida's buried memories provide long-awaited answers.",
                 "still_image": "",
                 "tvmaze_episode_id": 3665762,
                 "id": 8,
@@ -168282,7 +168296,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2758953,
                 "id": 121,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168296,7 +168310,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2758954,
                 "id": 122,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168310,7 +168324,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2758955,
                 "id": 123,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168324,7 +168338,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2758956,
                 "id": 124,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168338,7 +168352,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2758957,
                 "id": 125,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168352,7 +168366,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2937794,
                 "id": 126,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168366,7 +168380,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2937795,
                 "id": 127,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168380,7 +168394,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2937796,
                 "id": 128,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168394,7 +168408,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2937797,
                 "id": 129,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168408,7 +168422,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2937798,
                 "id": 130,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168422,7 +168436,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979658,
                 "id": 131,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168436,7 +168450,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979659,
                 "id": 132,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168450,7 +168464,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979660,
                 "id": 133,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168464,7 +168478,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979661,
                 "id": 134,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168478,7 +168492,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979662,
                 "id": 135,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168492,7 +168506,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979663,
                 "id": 136,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168506,7 +168520,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979664,
                 "id": 137,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168520,7 +168534,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979665,
                 "id": 138,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168534,7 +168548,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979666,
                 "id": 139,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168548,7 +168562,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979667,
                 "id": 140,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
