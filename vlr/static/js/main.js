@@ -52,6 +52,33 @@ document.addEventListener("DOMContentLoaded", () => {
     const collapseBtn = document.getElementById("btn-collapse-sidebar");
     const expandBtn = document.getElementById("btn-expand-sidebar");
 
+    // ── Toast helper ──────────────────────────────────────────────────────────
+    // type: "info" | "success" | "warn" | "error"
+    function showToast(message, type = "info", duration = 3000) {
+        let container = document.getElementById("toast-container");
+        if (!container) {
+            container = document.createElement("div");
+            container.id = "toast-container";
+            document.body.appendChild(container);
+        }
+        const toast = document.createElement("div");
+        toast.className = `toast toast-${type}`;
+        const icons = { info: "fa-circle-info", success: "fa-circle-check", warn: "fa-triangle-exclamation", error: "fa-circle-xmark" };
+        toast.innerHTML = `<i class="fa-solid ${icons[type] || icons.info}"></i><span>${message}</span>`;
+        container.appendChild(toast);
+        // Animate in
+        requestAnimationFrame(() => toast.classList.add("toast-visible"));
+        // Animate out then remove
+        const hide = () => {
+            toast.classList.remove("toast-visible");
+            toast.classList.add("toast-hiding");
+            toast.addEventListener("transitionend", () => toast.remove(), { once: true });
+        };
+        const timer = setTimeout(hide, duration);
+        toast.addEventListener("click", () => { clearTimeout(timer); hide(); });
+    }
+    // ─────────────────────────────────────────────────────────────────────────
+
     function setSidebarCollapsed(collapsed) {
         if (!filterSidebar) return;
         if (collapsed) {
@@ -1329,7 +1356,7 @@ document.addEventListener("DOMContentLoaded", () => {
             try {
                 const checkedNames = getCheckedTournamentNames();
                 if (checkedNames.size === 0) {
-                    alert("No tournaments are selected. Check at least one tournament in the sidebar to refresh.");
+                    showToast("No tournaments selected — check at least one in the sidebar.", "warn");
                     return;
                 }
 
@@ -1354,7 +1381,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
 
                 if (matchesToRefresh.length === 0) {
-                    alert("All matches for the selected tournaments are already up to date.");
+                    showToast("All matches for selected tournaments are already up to date.", "success");
                     return;
                 }
 
@@ -1449,7 +1476,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 window.scrollTo(0, scrollY);
             } catch (err) {
                 console.error("Error refreshing selected tournaments:", err);
-                alert("Failed to refresh match data. Please try again later.");
+                showToast("Failed to refresh match data. Please try again.", "error");
             } finally {
                 refreshBtn.disabled = false;
                 refreshBtn.innerHTML = `<i class="fa-solid fa-arrows-rotate"></i>`;
