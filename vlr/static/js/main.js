@@ -1320,45 +1320,123 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 5. AJAX Live Sync Data
+    // 5. AJAX Live Sync Data — updates only the checked tournaments' existing match cards
     if (refreshBtn) {
         refreshBtn.addEventListener("click", async () => {
-            const icon = refreshBtn.querySelector("i");
-            if (icon) icon.classList.add("spinning");
             refreshBtn.disabled = true;
             refreshBtn.innerHTML = `<i class="fa-solid fa-arrows-rotate spinning"></i>`;
-            
-            try {
-                const start = scrapeStart ? (parseInt(scrapeStart.value) || null) : null;
-                const end = scrapeEnd ? (parseInt(scrapeEnd.value) || null) : null;
-                const url = (start && end) ? `/api/matches?start=${start}&end=${end}` : `/api/matches`;
-                const response = await fetch(url);
-                if (!response.ok) throw new Error("Sync failed");
-                const matches = await response.json();
-                
-                // Keep the in-memory leaderboard dataset updated
-                INITIAL_MATCHES = matches;
 
-                // Full-stats dataset (leaderboard/standings) is now stale — refetch on next open
-                cachedAllMatches = null;
+            try {
+                const checkedNames = getCheckedTournamentNames();
+                if (checkedNames.size === 0) {
+                    alert("No tournaments are selected. Check at least one tournament in the sidebar to refresh.");
+                    return;
+                }
+
+                // Only refresh matches that belong to currently checked tournaments
+                const matchesToRefresh = (INITIAL_MATCHES || []).filter(
+                    m => m && checkedNames.has(m.tournament)
+                );
+
+                if (matchesToRefresh.length === 0) {
+                    alert("No matches found for the selected tournaments.");
+                    return;
+                }
 
                 const scrollY = window.scrollY;
+                let refreshed = 0;
 
-                // Re-render matches grid
-                renderMatchesGrid(matches);
-                
-                // Re-render tournament list in sidebar
-                updateTournamentList(matches);
-                
-                // Re-apply filters with new elements
+                for (const match of matchesToRefresh) {
+                    try {
+                        const data = await fetch(`/api/match/${match.id}?refresh=true`).then(r => r.json());
+                        if (!data || data.error) continue;
+
+                        data.has_stats = matchHasCompleteStats(data);
+                        data.has_details = matchHasCompleteDetails(data);
+
+                        // Update in-memory match list
+                        const idx = INITIAL_MATCHES.findIndex(m => m.id === data.id);
+                        if (idx !== -1) INITIAL_MATCHES[idx] = data;
+
+                        // Patch the existing card in-place without re-rendering
+                        const card = document.querySelector(`.match-card[data-id="${data.id}"]`);
+                        if (card) {
+                            card.setAttribute("data-score1", data.score1 || "");
+                            card.setAttribute("data-score2", data.score2 || "");
+                            if (data.status) card.setAttribute("data-status", data.status.toLowerCase());
+
+                            const statusBadge = card.querySelector(".match-status-badge");
+                            if (statusBadge && data.status) {
+                                statusBadge.className = `match-status-badge status-${data.status.toLowerCase()}`;
+                                const hasStats = matchHasCompleteDetails(data);
+                                const dataStatus = data.status.toLowerCase();
+                                if (dataStatus === "completed" && hasStats) {
+                                    statusBadge.innerHTML = '<i class="fa-solid fa-circle-check stats-loaded-check" title="Stats Loaded"></i> COMPLETED';
+                                } else if (dataStatus === "live") {
+                                    statusBadge.innerHTML = '<span class="live-dot"></span> LIVE';
+                                } else {
+                                    statusBadge.textContent = data.status.toUpperCase();
+                                }
+                            }
+
+                            const vsScoreContainer = card.querySelector(".match-vs-score");
+                            if (vsScoreContainer) {
+                                const s1 = parseInt(data.score1) || 0;
+                                const s2 = parseInt(data.score2) || 0;
+                                vsScoreContainer.innerHTML = `
+                                    <div class="score-display">
+                                        <span class="score-num ${s1 > s2 ? 'winner' : ''}">${data.score1 || '0'}</span>
+                                        <span class="score-divider">-</span>
+                                        <span class="score-num ${s2 > s1 ? 'winner' : ''}">${data.score2 || '0'}</span>
+                                    </div>
+                                `;
+                            }
+
+                            // Resolve TBD team names / logos
+                            const t1NameEl = card.querySelector(".team-1 .team-name");
+                            const t1LogoWrapper = card.querySelector(".team-1 .logo-wrapper");
+                            if (t1NameEl && data.team1 && data.team1 !== "TBD") {
+                                t1NameEl.textContent = data.team1;
+                                t1NameEl.title = data.team1;
+                                if (t1LogoWrapper && data.team1_logo) {
+                                    const img = t1LogoWrapper.querySelector(".team-logo");
+                                    const init = t1LogoWrapper.querySelector(".team-initial");
+                                    if (img) { img.src = data.team1_logo; img.alt = `${data.team1} logo`; img.style.display = ""; img.onerror = function() { this.style.display = "none"; if (init) init.style.display = "flex"; }; }
+                                    if (init) { init.style.display = "none"; init.textContent = data.team1[0].toUpperCase(); }
+                                }
+                            }
+
+                            const t2NameEl = card.querySelector(".team-2 .team-name");
+                            const t2LogoWrapper = card.querySelector(".team-2 .logo-wrapper");
+                            if (t2NameEl && data.team2 && data.team2 !== "TBD") {
+                                t2NameEl.textContent = data.team2;
+                                t2NameEl.title = data.team2;
+                                if (t2LogoWrapper && data.team2_logo) {
+                                    const img = t2LogoWrapper.querySelector(".team-logo");
+                                    const init = t2LogoWrapper.querySelector(".team-initial");
+                                    if (img) { img.src = data.team2_logo; img.alt = `${data.team2} logo`; img.style.display = ""; img.onerror = function() { this.style.display = "none"; if (init) init.style.display = "flex"; }; }
+                                    if (init) { init.style.display = "none"; init.textContent = data.team2[0].toUpperCase(); }
+                                }
+                            }
+                        }
+
+                        refreshed++;
+                    } catch (err) {
+                        console.warn(`Refresh failed for match ${match.id}:`, err);
+                    }
+                }
+
+                // Sync INITIAL_MATCHES with DB state (no scraping, read-only)
+                await reloadMatchesFromView();
+                cachedAllMatches = null;
+
+                // Restore scroll and re-apply filters
                 applyFilters();
-
                 window.scrollTo(0, scrollY);
             } catch (err) {
-                console.error("Error syncing data:", err);
-                alert("Failed to sync live data from VLR.gg. Please try again later.");
+                console.error("Error refreshing selected tournaments:", err);
+                alert("Failed to refresh match data. Please try again later.");
             } finally {
-                if (icon) icon.classList.remove("spinning");
                 refreshBtn.disabled = false;
                 refreshBtn.innerHTML = `<i class="fa-solid fa-arrows-rotate"></i>`;
             }
