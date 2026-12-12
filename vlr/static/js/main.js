@@ -1333,13 +1333,28 @@ document.addEventListener("DOMContentLoaded", () => {
                     return;
                 }
 
-                // Only refresh matches that belong to currently checked tournaments
-                const matchesToRefresh = (INITIAL_MATCHES || []).filter(
-                    m => m && checkedNames.has(m.tournament)
-                );
+                // Only refresh matches that belong to currently checked tournaments,
+                // and that actually need updating:
+                //   • Live matches always need a refresh (score/status changes constantly)
+                //   • Completed matches without full details need a fetch
+                //   • Upcoming matches whose time has already passed need a fetch (probably finished)
+                //   • Upcoming matches still in the future are skipped — nothing has changed
+                //   • Completed matches with full details are skipped — nothing left to fetch
+                const nowMs = Date.now();
+                const matchesToRefresh = (INITIAL_MATCHES || []).filter(m => {
+                    if (!m || !checkedNames.has(m.tournament)) return false;
+                    const status = (m.status || "").toLowerCase();
+                    const ts = m.unix_timestamp ? m.unix_timestamp * 1000 : 0;
+                    if (status === "live") return true;
+                    if (status === "completed") return !matchHasCompleteDetails(m);
+                    // Upcoming: skip if the match is genuinely still in the future
+                    if (ts > 0 && ts > nowMs) return false;
+                    // Upcoming with unknown or past timestamp — worth checking
+                    return true;
+                });
 
                 if (matchesToRefresh.length === 0) {
-                    alert("No matches found for the selected tournaments.");
+                    alert("All matches for the selected tournaments are already up to date.");
                     return;
                 }
 
@@ -1426,12 +1441,11 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 }
 
-                // Sync INITIAL_MATCHES with DB state (no scraping, read-only)
-                await reloadMatchesFromView();
+                // INITIAL_MATCHES was already patched in-place above — no re-render needed.
+                // Just refresh the leaderboard cache and re-apply visibility filters.
                 cachedAllMatches = null;
-
-                // Restore scroll and re-apply filters
                 applyFilters();
+                updateMissingStatsLoaderButton();
                 window.scrollTo(0, scrollY);
             } catch (err) {
                 console.error("Error refreshing selected tournaments:", err);
