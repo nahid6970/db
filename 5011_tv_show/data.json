@@ -12906,7 +12906,7 @@
                 "air_date": "2026-12-11",
                 "airtime": "07:00",
                 "air_datetime": "2026-12-12T01:00:00+00:00",
-                "overview": "",
+                "overview": "Last week on SmackDown, Baron Corbin interfered in the match pitting Cody Rhodes and Penta against Sami Zayn and Johnny Gargano and once again hit The American Nightmare with Hacksaw Jim Duggan's 2x4. Tonight, Rhodes will look for payback when he battles Corbin.Moments after Damian Priest got himself disqualified last week by hitting Rey Fenix with a television monitor, Lil Yachty emerged to attack the irate Superstar with a Kendo stick.\u00a0Now, Priest is out to make Yachty pay when they go one-on-one.Paige and Chelsea Green emerged victorious in tag team action against rivals WWE Women's Champion Tiffany Stratton and Blake Monroe last week. But how will Paige fare against The Glamour one-on-one?\u00a0The Miz and Kit Wilson are set to face mystery opponents in Perth, Australia. The match was made when the outspoken duo confronted General Manager Nick Aldis with a. list of complaints last week, including being left out of The John Cena Classic and excluded from Team USA at Survivor Series. In response, Aldis agreed to put them in a match on the SmackDown before Wrestlepalooza against a surprise tag team tailored specifically for them.",
                 "still_image": "",
                 "tvmaze_episode_id": 3717643,
                 "id": 1425,
@@ -13320,20 +13320,6 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3554515,
                 "id": 1396,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 27,
-                "episode_number": 20,
-                "title": "#1393 - Colonial Life Arena in Columbia, SC",
-                "air_date": "2026-05-15",
-                "airtime": "06:00",
-                "air_datetime": "2026-05-16T00:00:00+00:00",
-                "overview": "Will Gunther, however, officially move to SmackDown\u00a0in order to challenge The American Nightmare.After successfully defending the United States Championship against Sami Zayn at WWE Backlash, Trick Williams will walk back into the University of South Carolina in his lemon pepper steppers for a special homecoming celebration.",
-                "still_image": "",
-                "tvmaze_episode_id": 3554514,
-                "id": 1395,
                 "watched": true,
                 "notify": "seen"
             }
@@ -14872,7 +14858,7 @@
         "title": "Secret Level",
         "year": "2024",
         "overview": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/tXMi6tb1owDAALnFFqnWjjd26if.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
         "directory_path": "",
         "genres": [
             "Animation",
@@ -46826,6 +46812,20 @@
         "episodes": [
             {
                 "season_number": 2,
+                "episode_number": 12,
+                "title": "Episode 12",
+                "air_date": "2026-12-19",
+                "airtime": "15:25",
+                "air_datetime": "2026-12-19T09:25:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3849240,
+                "id": 182,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
                 "episode_number": 11,
                 "title": "Episode 11",
                 "air_date": "2026-12-12",
@@ -47081,7 +47081,7 @@
             {
                 "season_number": 1,
                 "episode_number": 163,
-                "title": "Dante vs. The Captain of the Black Bulls Squad",
+                "title": "Dante VS The Captain of the Black Bulls",
                 "air_date": "2021-02-09",
                 "airtime": "15:25",
                 "air_datetime": "2021-02-09T09:25:00+00:00",
@@ -47179,7 +47179,7 @@
             {
                 "season_number": 1,
                 "episode_number": 156,
-                "title": "Awakening Power",
+                "title": "Awakening Powers",
                 "air_date": "2020-12-15",
                 "airtime": "15:25",
                 "air_datetime": "2020-12-15T09:25:00+00:00",
@@ -47347,7 +47347,7 @@
             {
                 "season_number": 1,
                 "episode_number": 144,
-                "title": "Those Who Wish to Destroy Devils",
+                "title": "Those Who Wish for the Devil's Demise",
                 "air_date": "2020-09-22",
                 "airtime": "15:25",
                 "air_datetime": "2020-09-22T09:25:00+00:00",
@@ -47543,7 +47543,7 @@
             {
                 "season_number": 1,
                 "episode_number": 130,
-                "title": "The New Magic Knight Squad Captains' Meeting",
+                "title": "The New Magic Knights Captain Conference",
                 "air_date": "2020-04-14",
                 "airtime": "15:25",
                 "air_datetime": "2020-04-14T09:25:00+00:00",
@@ -47557,7 +47557,7 @@
             {
                 "season_number": 1,
                 "episode_number": 129,
-                "title": "Devil Megicula",
+                "title": "The Devil Megicula",
                 "air_date": "2020-04-07",
                 "airtime": "15:25",
                 "air_datetime": "2020-04-07T09:25:00+00:00",
@@ -47627,7 +47627,7 @@
             {
                 "season_number": 1,
                 "episode_number": 124,
-                "title": "Nero Reminiscences Part 2",
+                "title": "Nero Reminisces... Part Two",
                 "air_date": "2020-03-03",
                 "airtime": "15:25",
                 "air_datetime": "2020-03-03T09:25:00+00:00",
@@ -47641,7 +47641,7 @@
             {
                 "season_number": 1,
                 "episode_number": 123,
-                "title": "Nero Reminiscences Part 1",
+                "title": "Nero Reminisces... Part One",
                 "air_date": "2020-02-25",
                 "airtime": "15:25",
                 "air_datetime": "2020-02-25T09:25:00+00:00",
@@ -48215,7 +48215,7 @@
             {
                 "season_number": 1,
                 "episode_number": 82,
-                "title": "Clover Clips: The Nightmarish Charmy Special!",
+                "title": "Petit Clover! The Nightmarish Charmy SP!",
                 "air_date": "2019-05-07",
                 "airtime": "15:25",
                 "air_datetime": "2019-05-07T09:25:00+00:00",
@@ -48355,7 +48355,7 @@
             {
                 "season_number": 1,
                 "episode_number": 72,
-                "title": "St. Elmo's Fire",
+                "title": "Saint Elmo's Fire",
                 "air_date": "2019-02-26",
                 "airtime": "15:25",
                 "air_datetime": "2019-02-26T09:25:00+00:00",
@@ -48439,7 +48439,7 @@
             {
                 "season_number": 1,
                 "episode_number": 66,
-                "title": "The Secret of the Eye of the Midnight Sun",
+                "title": "The Eye of the Midnight Sun's Secret",
                 "air_date": "2019-01-15",
                 "airtime": "15:25",
                 "air_datetime": "2019-01-15T09:25:00+00:00",
@@ -48495,7 +48495,7 @@
             {
                 "season_number": 1,
                 "episode_number": 62,
-                "title": "Bettering One Another",
+                "title": "Those Who Boost Each Other Up",
                 "air_date": "2018-12-11",
                 "airtime": "15:25",
                 "air_datetime": "2018-12-11T09:25:00+00:00",
@@ -48542,7 +48542,7 @@
                 "airtime": "15:25",
                 "air_datetime": "2018-11-20T09:25:00+00:00",
                 "overview": "Noelle uses her water magic to try to put out the fires that have sprouted up around the forest while Asta, Finral, and Vanessa confront another member of the Third Eye, Fana. Asta tries to reason with Fana by talking to her, but that quickly gets shut down when Fana attacks with her fire spirit, salamander. They soon find out that Fana not only has fire magic, but other magic using different attributes...",
-                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/211/527767.jpg",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643309.jpg",
                 "tvmaze_episode_id": 1536541,
                 "id": 59,
                 "watched": true,
@@ -48551,12 +48551,12 @@
             {
                 "season_number": 1,
                 "episode_number": 58,
-                "title": "The Battlefield Decision",
+                "title": "Battlefield Decision",
                 "air_date": "2018-11-13",
                 "airtime": "15:25",
                 "air_datetime": "2018-11-13T09:25:00+00:00",
                 "overview": "While Asta and the others were meeting with the Queen of Witches, the forces of the Diamond Kingdom and the Eye of the Midnight Sun were getting closer to the Witches' Forest. The party asks the Queen of Witches to cure Asta's arms so he can help protect the witches from the incoming forces. The Queen of Witches takes interest in Asta's anti-magic sword and cures Asta's arms. The party splits up into two different teams to go face off with both of the incoming forces.",
-                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/211/527766.jpg",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643303.jpg",
                 "tvmaze_episode_id": 1536540,
                 "id": 58,
                 "watched": true,
@@ -48570,7 +48570,7 @@
                 "airtime": "15:25",
                 "air_datetime": "2018-11-06T09:25:00+00:00",
                 "overview": "Noelle and Finral go to visit Asta's sword instructor, Fanzell, in hopes that he'd know a way to fix Asta's arms. Fanzell's fiancee, Domina, tells them that the Queen of Witches in the Witches' Forest should be able to dispel ancient curses, so they go to visit her. They eventually get Asta as well as Mariella to tag along and Domina leads them to the forest. However an incident occurs and their infiltration soon gets found out. They manage to bust into the Queen of Witches's mansion, but she already had a prior guest. It was Vanessa, who also came from the Witches' Forest just like Domina...",
-                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/211/527765.jpg",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643289.jpg",
                 "tvmaze_episode_id": 1536539,
                 "id": 57,
                 "watched": true,
@@ -49041,7 +49041,7 @@
             {
                 "season_number": 1,
                 "episode_number": 23,
-                "title": "The King of the Crimson Lions",
+                "title": "The Crimson Lion King",
                 "air_date": "2018-03-13",
                 "airtime": "15:25",
                 "air_datetime": "2018-03-13T09:25:00+00:00",
@@ -49223,7 +49223,7 @@
             {
                 "season_number": 1,
                 "episode_number": 10,
-                "title": "Guardians",
+                "title": "Those Who Protect",
                 "air_date": "2017-12-05",
                 "airtime": "15:25",
                 "air_datetime": "2017-12-05T09:25:00+00:00",
@@ -49251,7 +49251,7 @@
             {
                 "season_number": 1,
                 "episode_number": 8,
-                "title": "Go! Go! My First Mission",
+                "title": "Go! Go! First Mission",
                 "air_date": "2017-11-21",
                 "airtime": "15:25",
                 "air_datetime": "2017-11-21T09:25:00+00:00",
@@ -49265,7 +49265,7 @@
             {
                 "season_number": 1,
                 "episode_number": 7,
-                "title": "Another New Member",
+                "title": "The Other New Recruit",
                 "air_date": "2017-11-14",
                 "airtime": "15:25",
                 "air_datetime": "2017-11-14T09:25:00+00:00",
@@ -49293,7 +49293,7 @@
             {
                 "season_number": 1,
                 "episode_number": 5,
-                "title": "The Road to the Wizard King",
+                "title": "The Path to the Wizard King",
                 "air_date": "2017-10-31",
                 "airtime": "15:25",
                 "air_datetime": "2017-10-31T09:25:00+00:00",
@@ -49321,7 +49321,7 @@
             {
                 "season_number": 1,
                 "episode_number": 3,
-                "title": "To the Royal Capital!",
+                "title": "To the Royal Capital of the Clover Kingdom!",
                 "air_date": "2017-10-17",
                 "airtime": "15:25",
                 "air_datetime": "2017-10-17T09:25:00+00:00",
@@ -49335,7 +49335,7 @@
             {
                 "season_number": 1,
                 "episode_number": 2,
-                "title": "A Young Man's Vow",
+                "title": "The Boys' Promise",
                 "air_date": "2017-10-10",
                 "airtime": "15:25",
                 "air_datetime": "2017-10-10T09:25:00+00:00",
@@ -145268,7 +145268,7 @@
         "title": "Vought Rising",
         "year": "",
         "overview": "A twisted murder mystery about the origins of Vought in the 1950s, the early exploits of Soldier Boy, and the diabolical maneuvers of a Supe known to fans as Stormfront, who was then going by the name Clara Vought.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/ls8TuhoTYu86l5HaXFDbFnjK33l.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/qCkkIc0ZfP6Q1KCwAhRQSI1ywE1.jpg",
         "directory_path": "",
         "genres": [
             "Sci-Fi & Fantasy",
@@ -145278,7 +145278,22 @@
         "rating": null,
         "tmdb_rating": 0.0,
         "status": "Continuing",
-        "episodes": [],
+        "episodes": [
+            {
+                "season_number": 1,
+                "episode_number": 1,
+                "title": "TBA",
+                "air_date": "2027-03-03",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-03T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3849108,
+                "id": 1,
+                "watched": false,
+                "notify": "unseen"
+            }
+        ],
         "tvmaze_id": 78642,
         "episode_source": "tvmaze",
         "episodes_updated_at": "2026-09-08T13:37:02.820658",
@@ -157942,7 +157957,7 @@
         "title": "Dark Matter",
         "year": "2024",
         "overview": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/3Q6IF6vMeurpZE0hytEoqRueQpM.jpg",
         "directory_path": "",
         "genres": [
             "Sci-Fi & Fantasy",
@@ -159072,7 +159087,7 @@
             "War & Politics"
         ],
         "rating": 4,
-        "tmdb_rating": 7.8,
+        "tmdb_rating": 7.7,
         "status": "Continuing",
         "episodes": [
             {
@@ -165080,7 +165095,7 @@
             "Mystery"
         ],
         "rating": null,
-        "tmdb_rating": 7.5,
+        "tmdb_rating": 7.6,
         "status": "Continuing",
         "episodes": [
             {
@@ -165198,11 +165213,11 @@
             {
                 "season_number": 1,
                 "episode_number": 9,
-                "title": "Episode 9",
+                "title": "Reunion",
                 "air_date": "2026-12-18",
                 "airtime": "18:00",
                 "air_datetime": "2026-12-18T12:00:00+00:00",
-                "overview": "",
+                "overview": "Jonah goes rogue to save Saga while Jurek closes in on unfinished business.",
                 "still_image": "",
                 "tvmaze_episode_id": 3665763,
                 "id": 9,
@@ -165247,7 +165262,7 @@
             "Sci-Fi & Fantasy"
         ],
         "rating": "5",
-        "tmdb_rating": 8.2,
+        "tmdb_rating": 8.1,
         "status": "Continuing",
         "episodes": [
             {
@@ -168576,7 +168591,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979668,
                 "id": 141,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168590,7 +168605,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979669,
                 "id": 142,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168604,7 +168619,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979670,
                 "id": 143,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168618,7 +168633,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 2979671,
                 "id": 144,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -170146,6 +170161,104 @@
                 "id": 253,
                 "watched": false,
                 "notify": "seen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 169,
+                "title": "Episode 254",
+                "air_date": "2026-12-15",
+                "airtime": "08:00",
+                "air_datetime": "2026-12-15T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857517,
+                "id": 254,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 170,
+                "title": "Episode 255",
+                "air_date": "2026-12-22",
+                "airtime": "08:00",
+                "air_datetime": "2026-12-22T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857518,
+                "id": 255,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 171,
+                "title": "Episode 256",
+                "air_date": "2026-12-29",
+                "airtime": "08:00",
+                "air_datetime": "2026-12-29T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857519,
+                "id": 256,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 172,
+                "title": "Episode 257",
+                "air_date": "2027-01-05",
+                "airtime": "08:00",
+                "air_datetime": "2027-01-05T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857570,
+                "id": 257,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 173,
+                "title": "Episode 258",
+                "air_date": "2027-01-12",
+                "airtime": "08:00",
+                "air_datetime": "2027-01-12T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857571,
+                "id": 258,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 174,
+                "title": "Episode 259",
+                "air_date": "2027-01-19",
+                "airtime": "08:00",
+                "air_datetime": "2027-01-19T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857572,
+                "id": 259,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 3,
+                "episode_number": 175,
+                "title": "Episode 260",
+                "air_date": "2027-01-26",
+                "airtime": "08:00",
+                "air_datetime": "2027-01-26T02:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3857573,
+                "id": 260,
+                "watched": false,
+                "notify": "unseen"
             }
         ],
         "tvmaze_id": 52178,
@@ -171923,7 +172036,7 @@
         "title": "Lanterns",
         "year": "2026",
         "overview": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
         "directory_path": "",
         "genres": [
             "Drama",
