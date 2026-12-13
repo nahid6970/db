@@ -12910,7 +12910,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3717643,
                 "id": 1425,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -46827,15 +46827,15 @@
             {
                 "season_number": 2,
                 "episode_number": 11,
-                "title": "Episode 11",
+                "title": "Partner",
                 "air_date": "2026-12-12",
                 "airtime": "15:25",
                 "air_datetime": "2026-12-12T09:25:00+00:00",
-                "overview": "",
-                "still_image": "",
+                "overview": "Asta and Magic Knights Squad captains battle against Lucifero.",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643915.jpg",
                 "tvmaze_episode_id": 3839569,
                 "id": 181,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168913,7 +168913,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3127067,
                 "id": 164,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168927,7 +168927,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3127068,
                 "id": 165,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -168941,7 +168941,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3194109,
                 "id": 166,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
