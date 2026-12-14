@@ -1,5 +1,37 @@
 # Recent Development Log
 
+## [2026-12-12] - Refresh Button Scoped to Checked Tournaments + Smart Skip + Toast Notifications
+
+**What We Accomplished:**
+
+### Refresh button now only updates checked tournaments
+- `#refresh-data-btn` no longer calls `GET /api/matches` (which scraped all of VLR.gg globally)
+- Instead it reads `getCheckedTournamentNames()` from `#tournament-checklist` and filters `INITIAL_MATCHES` to only those tournaments
+- For each eligible match it calls `GET /api/match/<id>?refresh=true` and patches the card in-place (score, status badge, team names/logos) — no grid re-render, no flicker, scroll position preserved
+- After the loop: `cachedAllMatches = null`, `applyFilters()`, `updateMissingStatsLoaderButton()` — no `reloadMatchesFromView()` (that caused the visible sync/flash by calling `renderMatchesGrid`)
+- Adding new tournaments still goes through `#tournament-browser-modal` as before
+
+### Smart skip — only fetches matches that actually need updating
+Matches are filtered before fetching using this logic:
+- **Live** → always fetch (score/status changes constantly)
+- **Completed, `has_details` = false** → fetch (missing maps/player stats/photos)
+- **Completed, `has_details` = true** → **skip** (fully loaded, nothing to update)
+- **Upcoming, timestamp in future** → **skip** (nothing has happened yet)
+- **Upcoming, timestamp in past or unknown** → fetch (probably finished / worth checking)
+
+If all matches are already up to date, the button shows a toast instead of fetching anything.
+
+### Toast notification system (replaces browser `alert()`)
+- Added `showToast(message, type, duration)` helper inside DOMContentLoaded — reusable anywhere in the app
+- Types: `info` (blue), `success` (green), `warn` (amber), `error` (red)
+- Slides up from bottom-right, auto-dismisses after 3s, click to dismiss early
+- All three `alert()` calls in the refresh handler replaced with appropriate toast types
+- CSS added at end of `style.css` with dark/light theme support and left-border color accent
+
+**Files Modified:**
+- `static/js/main.js`
+- `static/css/style.css`
+
 ## [2026-06-19 00:33] - Reverted Pagination
 
 Removed all pagination-related changes (server-side page slicing, Prev/Next bar, tournament reload on check/uncheck). Back to original: matches sliced by `per_page` setting, tournament check/uncheck saves and filters client-side instantly via `applyFilters()` — no page reload.

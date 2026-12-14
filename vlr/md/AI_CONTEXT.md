@@ -47,7 +47,20 @@ Array of `{name, logo}` objects, oldest-first (newest rendered first via JS/Jinj
 - `sync_lock` and `details_lock` are module-level threading locks in `scraper.py`
 - Theme applied server-side on `<body class="light">` — no flash
 
-## Match Detail Modal
+## Refresh Button (`#refresh-data-btn`)
+- Does **not** call `GET /api/matches` (global scrape) — only updates existing match cards
+- Reads `getCheckedTournamentNames()` → filters `INITIAL_MATCHES` to checked tournaments
+- Smart skip: fetches only Live matches, Completed without full details, and Upcoming with past/unknown timestamp
+- Patches cards in-place via `GET /api/match/<id>?refresh=true` — no `renderMatchesGrid`, no flicker
+- After loop: `cachedAllMatches = null`, `applyFilters()`, `updateMissingStatsLoaderButton()`
+- Uses `showToast()` for all feedback (no `alert()`)
+
+## Toast Notifications
+- `showToast(message, type, duration)` — defined inside DOMContentLoaded, reusable app-wide
+- Types: `"info"` (blue) · `"success"` (green) · `"warn"` (amber) · `"error"` (red)
+- Renders into `#toast-container` (fixed bottom-right), slides in/out, click to dismiss
+- CSS in `style.css` under `/* ===== Toast Notifications =====  */`
+
 - Click any match card → opens in-app modal (no longer opens VLR.gg tab)
 - Modal: square corners, no header — `×` floats `position:absolute` top-right
 - Shows: team logos + scoreline, map cards, player stats tabs, VLR.gg ↗ button
