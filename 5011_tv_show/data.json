@@ -152949,6 +152949,76 @@
         "episodes": [
             {
                 "season_number": 34,
+                "episode_number": 13,
+                "title": "#1766 - TD Garden in Boston, MA",
+                "air_date": "2027-03-29",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-29T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859795,
+                "id": 6920,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 34,
+                "episode_number": 12,
+                "title": "#1765 - KeyBank Center in Buffalo, NY",
+                "air_date": "2027-03-22",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-22T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859794,
+                "id": 6919,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 34,
+                "episode_number": 11,
+                "title": "#1764 - Bell Centre in Montreal, QC",
+                "air_date": "2027-03-15",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-15T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859793,
+                "id": 6918,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 34,
+                "episode_number": 10,
+                "title": "#1763 - Colonial Life Arena in Columbia, SC",
+                "air_date": "2027-03-08",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-08T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859792,
+                "id": 6917,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 34,
+                "episode_number": 9,
+                "title": "#1762 - CFG Bank Arena in Baltimore, MD",
+                "air_date": "2027-03-01",
+                "airtime": "18:00",
+                "air_datetime": "2027-03-01T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859791,
+                "id": 6916,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 34,
                 "episode_number": 8,
                 "title": "#1761 - Gainbridge Fieldhouse in Indianapolis, IN",
                 "air_date": "2027-02-22",
@@ -153108,11 +153178,11 @@
                 "air_date": "2026-12-14",
                 "airtime": "18:00",
                 "air_datetime": "2026-12-14T12:00:00+00:00",
-                "overview": "",
+                "overview": "Don't miss all the fallout from Wrestlepalooza, where Carmelo Hayes and Cruz Montana of The 946 reigned supreme over Seth Rollins and CM Punk, Chad Gable recaptured the Intercontinental Title from Ethan Page, and more.\u00a0Plus, Bayley battles Stephanie Vaquer in a Women's World Champion No. 1 Contender's Match.",
                 "still_image": "",
                 "tvmaze_episode_id": 3717635,
                 "id": 1752,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -153506,34 +153576,6 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3554523,
                 "id": 1724,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 33,
-                "episode_number": 21,
-                "title": "#1722 - Schottenstein Center in Columbus, OH",
-                "air_date": "2026-05-25",
-                "airtime": "18:00",
-                "air_datetime": "2026-05-25T12:00:00+00:00",
-                "overview": "Oba Femi opens the show to respond to Brock Lesnar's sneak attack.World Heavyweight Champion Roman Reigns and Jacob Fatu sign their contract for Tribal Combat.Penta (c) vs. Je'Von Evans for the Men's Intercontinental Championship.Bayley and Lyra Valkyria vs. Raquel Rodriguez and Roxanne Perez.Raw General Manager Adam Pearce is expecting Women's Intercontinental Champion Becky Lynch to appear.",
-                "still_image": "",
-                "tvmaze_episode_id": 3554522,
-                "id": 1723,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 33,
-                "episode_number": 20,
-                "title": "#1721 - Greensboro Coliseum in Greensboro, NC",
-                "air_date": "2026-05-18",
-                "airtime": "18:00",
-                "air_datetime": "2026-05-18T12:00:00+00:00",
-                "overview": "After Jacob Fatu refused to acknowledge The OTC and brutally laid out The Bloodline last week, how will World Heavyweight Champion Roman Reigns respond?\u00a0Find out tonight.The WWE Women's Tag Team Champions Paige and Brie Bella will have retribution on their mind when they put their title on the line against Roxanne Perez and Raquel Rodriguez.\u00a0Who will leave Raw with the gold? Will Women's World Champion Liv Morgan play a part in the outcome?Who will dare accept tonight's Oba Femi Open Challenge?With the highly anticipated Mask vs. Mask Match looming at AAA Noche de Los Grandes on Saturday, May 30, \"Original\" El Grande Americano and Los Americanos Hermanos are set to battle El Grande Americano and Los Americanos in a Trios Tornado Tag Team Match.",
-                "still_image": "",
-                "tvmaze_episode_id": 3554521,
-                "id": 1722,
                 "watched": true,
                 "notify": "seen"
             }
@@ -169137,7 +169179,7 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3194123,
                 "id": 180,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
@@ -170907,20 +170949,6 @@
                 "still_image": "",
                 "tvmaze_episode_id": 3440533,
                 "id": 461,
-                "watched": true,
-                "notify": "seen"
-            },
-            {
-                "season_number": 2026,
-                "episode_number": 3,
-                "title": "WrestleMania 42 Night 1 - Allegiant Stadium in Las Vegas, NV",
-                "air_date": "2026-04-18",
-                "airtime": "04:00",
-                "air_datetime": "2026-04-18T22:00:00+00:00",
-                "overview": "Undisputed WWE Championship Match: Cody Rhodes (c) vs. Randy Orton (with Pat McAfee).Women's World Championship Match: Stephanie Vaquer (c) vs. Liv Morgan.Seth Rollins vs. Gunther.Women's Intercontinental Championship Match: AJ Lee (c) vs. Becky Lynch.WWE Women's Tag Team Championship Fatal 4-Way Match: Nia Jax &amp; Lash Legend (c) vs. Charlotte Flair &amp; Alexa Bliss vs. Bayley &amp; Lyra Valkyria vs. The Bella Twins.\u00a0Unsanctioned Match: Jacob Fatu vs. Drew McIntyre.Six-Man Tag Team Match: Logan Paul, Austin Theory &amp; IShowSpeed vs. The Usos &amp; LA Knight.",
-                "still_image": "",
-                "tvmaze_episode_id": 3440532,
-                "id": 460,
                 "watched": true,
                 "notify": "seen"
             }
