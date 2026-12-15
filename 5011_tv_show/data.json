@@ -345,7 +345,7 @@
             "Action & Adventure"
         ],
         "rating": 4,
-        "tmdb_rating": 8.3,
+        "tmdb_rating": 8.2,
         "status": "Ended",
         "episodes": [
             {
@@ -3977,7 +3977,7 @@
         ],
         "rating": "4",
         "tmdb_rating": 7.9,
-        "status": "Continuing",
+        "status": "Ended",
         "episodes": [
             {
                 "season_number": 3,
@@ -12759,6 +12759,62 @@
         "tmdb_rating": 7.4,
         "status": "Continuing",
         "episodes": [
+            {
+                "season_number": 28,
+                "episode_number": 12,
+                "title": "#1437 - Rocket Arena in Cleveland, OH",
+                "air_date": "2027-03-19",
+                "airtime": "06:00",
+                "air_datetime": "2027-03-20T00:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859812,
+                "id": 6998,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 28,
+                "episode_number": 11,
+                "title": "#1436",
+                "air_date": "2027-03-12",
+                "airtime": "07:00",
+                "air_datetime": "2027-03-13T01:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859805,
+                "id": 6997,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 28,
+                "episode_number": 10,
+                "title": "#1435",
+                "air_date": "2027-03-05",
+                "airtime": "07:00",
+                "air_datetime": "2027-03-06T01:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859802,
+                "id": 6996,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 28,
+                "episode_number": 9,
+                "title": "#1434",
+                "air_date": "2027-02-26",
+                "airtime": "07:00",
+                "air_datetime": "2027-02-27T01:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3859796,
+                "id": 6995,
+                "watched": false,
+                "notify": "unseen"
+            },
             {
                 "season_number": 28,
                 "episode_number": 8,
@@ -152959,7 +153015,7 @@
                 "tvmaze_episode_id": 3859795,
                 "id": 6920,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 34,
@@ -152973,7 +153029,7 @@
                 "tvmaze_episode_id": 3859794,
                 "id": 6919,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 34,
@@ -152987,7 +153043,7 @@
                 "tvmaze_episode_id": 3859793,
                 "id": 6918,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 34,
@@ -153001,7 +153057,7 @@
                 "tvmaze_episode_id": 3859792,
                 "id": 6917,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 34,
@@ -153015,7 +153071,7 @@
                 "tvmaze_episode_id": 3859791,
                 "id": 6916,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 34,
@@ -170332,7 +170388,7 @@
             "Drama"
         ],
         "rating": 3,
-        "tmdb_rating": 7.7,
+        "tmdb_rating": 7.4,
         "status": "Continuing",
         "episodes": [
             {
