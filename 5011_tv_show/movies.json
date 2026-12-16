@@ -2240,7 +2240,7 @@
         "radarr_id": null,
         "title": "Artificial",
         "year": "2026",
-        "release_date": "2026-12-25",
+        "release_date": "2026-12-15",
         "digital_release_date": "",
         "category": "Hollywood",
         "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
@@ -2249,11 +2249,12 @@
         "genres": [
             "History",
             "Drama",
-            "Comedy"
+            "Comedy",
+            "Thriller"
         ],
         "runtime": 141,
-        "rating": null,
-        "tmdb_rating": 0.0,
+        "rating": 3,
+        "tmdb_rating": 5.7,
         "status": "Released",
         "watched": false,
         "added_date": "2026-09-13T23:49:34.120903",
