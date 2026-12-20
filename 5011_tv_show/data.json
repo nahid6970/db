@@ -46854,16 +46854,30 @@
         "episodes": [
             {
                 "season_number": 2,
+                "episode_number": 13,
+                "title": "Episode 13",
+                "air_date": "2026-12-26",
+                "airtime": "15:25",
+                "air_datetime": "2026-12-26T09:25:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3861144,
+                "id": 183,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
                 "episode_number": 12,
-                "title": "Episode 12",
+                "title": "The King of Devils and the Boys with No Magic",
                 "air_date": "2026-12-19",
                 "airtime": "15:25",
                 "air_datetime": "2026-12-19T09:25:00+00:00",
-                "overview": "",
-                "still_image": "",
+                "overview": "Asta and Liebe have their final showdown with Lucifero.",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646718.jpg",
                 "tvmaze_episode_id": 3849240,
                 "id": 182,
-                "watched": false,
+                "watched": true,
                 "notify": "seen"
             },
             {
