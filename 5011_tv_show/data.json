@@ -7852,7 +7852,7 @@
         "title": "Mirzapur",
         "year": "2018",
         "overview": "The iron-fisted Akhandanand Tripathi is a millionaire carpet exporter and the mafia don of Mirzapur. His son, Munna, is an unworthy, power-hungry heir who will stop at nothing to inherit his father's legacy. An incident at a wedding procession forces him to cross paths with Ramakant Pandit, an upstanding lawyer, and his sons, Guddu and Bablu. It snowballs into a game of ambition, power and greed that threatens the fabric of this lawless city.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/p0qM8hhlMF5DuxHBzl2EZR6TehX.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/qpXfFi4lWkuHdThFkPWtUmU1OWc.jpg",
         "directory_path": "",
         "genres": [
             "Crime",
@@ -15959,7 +15959,7 @@
         "title": "One-Punch Man",
         "year": "2015",
         "overview": "Saitama is a hero who only became a hero for fun. After three years of \u201cspecial\u201d training, though, he\u2019s become so strong that he\u2019s practically invincible. In fact, he\u2019s too strong\u2014even his mightiest opponents are taken out with a single punch, and it turns out that being devastatingly powerful is actually kind of a bore. With his passion for being a hero lost along with his hair, yet still faced with new enemies every day, how much longer can he keep it going?",
-        "cover_image": "https://image.tmdb.org/t/p/w500/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/3yvPziuLr2lT6DGP3M0jO7yjBVt.jpg",
         "directory_path": "",
         "genres": [
             "Animation",
@@ -15971,6 +15971,20 @@
         "tmdb_rating": 8.4,
         "status": "Continuing",
         "episodes": [
+            {
+                "season_number": 3,
+                "episode_number": 13,
+                "title": "Episode 13",
+                "air_date": "2027-01-09",
+                "airtime": "20:45",
+                "air_datetime": "2027-01-09T14:45:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3868222,
+                "id": 37,
+                "watched": false,
+                "notify": "unseen"
+            },
             {
                 "season_number": 3,
                 "episode_number": 12,
