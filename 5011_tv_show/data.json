@@ -12771,7 +12771,7 @@
                 "tvmaze_episode_id": 3859812,
                 "id": 6998,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 28,
@@ -12785,7 +12785,7 @@
                 "tvmaze_episode_id": 3859805,
                 "id": 6997,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 28,
@@ -12799,7 +12799,7 @@
                 "tvmaze_episode_id": 3859802,
                 "id": 6996,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 28,
@@ -12813,7 +12813,7 @@
                 "tvmaze_episode_id": 3859796,
                 "id": 6995,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 28,
@@ -15983,7 +15983,7 @@
                 "tvmaze_episode_id": 3868222,
                 "id": 37,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 3,
@@ -46878,7 +46878,7 @@
                 "tvmaze_episode_id": 3861144,
                 "id": 183,
                 "watched": false,
-                "notify": "unseen"
+                "notify": "seen"
             },
             {
                 "season_number": 2,
@@ -170830,9 +170830,9 @@
                 "season_number": 2027,
                 "episode_number": 4,
                 "title": "WrestleMania 43 Night 2 - Riyadh, Saudi Arabia",
-                "air_date": "",
-                "airtime": "20:00",
-                "air_datetime": "",
+                "air_date": "2027-04-11",
+                "airtime": "06:00",
+                "air_datetime": "2027-04-12T00:00:00+00:00",
                 "overview": "",
                 "still_image": "",
                 "tvmaze_episode_id": 3692742,
@@ -170844,9 +170844,9 @@
                 "season_number": 2027,
                 "episode_number": 3,
                 "title": "WrestleMania 43 Night 1 - Riyadh, Saudi Arabia",
-                "air_date": "",
-                "airtime": "20:00",
-                "air_datetime": "",
+                "air_date": "2027-04-10",
+                "airtime": "06:00",
+                "air_datetime": "2027-04-11T00:00:00+00:00",
                 "overview": "",
                 "still_image": "",
                 "tvmaze_episode_id": 3692741,
