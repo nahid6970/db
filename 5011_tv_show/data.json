@@ -156727,7 +156727,7 @@
             "Family"
         ],
         "rating": 4,
-        "tmdb_rating": 8.6,
+        "tmdb_rating": 8.7,
         "status": "Ended",
         "episodes": [
             {
@@ -165325,12 +165325,12 @@
             {
                 "season_number": 1,
                 "episode_number": 10,
-                "title": "Episode 10",
-                "air_date": "2026-12-25",
+                "title": "No Good Deed",
+                "air_date": "2026-12-23",
                 "airtime": "18:00",
-                "air_datetime": "2026-12-25T12:00:00+00:00",
-                "overview": "",
-                "still_image": "",
+                "air_datetime": "2026-12-23T12:00:00+00:00",
+                "overview": "Season finale. As the manhunt for Jurek reaches its breaking point, long-buried truths come to light.",
+                "still_image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647913.jpg",
                 "tvmaze_episode_id": 3665764,
                 "id": 10,
                 "watched": false,
