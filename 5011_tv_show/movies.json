@@ -4021,5 +4021,34 @@
         "status": "Released",
         "watched": true,
         "added_date": "2026-12-06T13:58:27.883405"
+    },
+    {
+        "id": 138,
+        "tmdb_id": 1505305,
+        "external_ids": {
+            "tmdb": 1505305,
+            "imdb": "tt36931126"
+        },
+        "radarr_id": null,
+        "title": "Immortal",
+        "year": "2026",
+        "release_date": "2026-09-04",
+        "digital_release_date": "2026-10-30",
+        "category": "Tamil / Telugu",
+        "overview": "An unsuspecting man finds himself at the center of a series of mysterious deaths, forcing him to confront a truth that could cost him everything.",
+        "cover_image": "https://image.tmdb.org/t/p/w500/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg",
+        "directory_path": "",
+        "genres": [
+            "Romance",
+            "Thriller",
+            "Horror",
+            "Fantasy"
+        ],
+        "runtime": 131,
+        "rating": 2,
+        "tmdb_rating": 4.5,
+        "status": "Released",
+        "watched": false,
+        "added_date": "2026-12-25T23:44:08.793594"
     }
 ]
