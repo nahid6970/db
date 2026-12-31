@@ -34173,6 +34173,76 @@
         "episodes": [
             {
                 "season_number": 2,
+                "episode_number": 6,
+                "title": "TBA",
+                "air_date": "2027-01-14",
+                "airtime": "18:00",
+                "air_datetime": "2027-01-14T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3873604,
+                "id": 14,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
+                "episode_number": 5,
+                "title": "TBA",
+                "air_date": "2027-01-14",
+                "airtime": "18:00",
+                "air_datetime": "2027-01-14T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3873603,
+                "id": 13,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
+                "episode_number": 4,
+                "title": "TBA",
+                "air_date": "2027-01-14",
+                "airtime": "18:00",
+                "air_datetime": "2027-01-14T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3873602,
+                "id": 12,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
+                "episode_number": 3,
+                "title": "TBA",
+                "air_date": "2027-01-14",
+                "airtime": "18:00",
+                "air_datetime": "2027-01-14T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3873601,
+                "id": 11,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
+                "episode_number": 2,
+                "title": "TBA",
+                "air_date": "2027-01-14",
+                "airtime": "18:00",
+                "air_datetime": "2027-01-14T12:00:00+00:00",
+                "overview": "",
+                "still_image": "",
+                "tvmaze_episode_id": 3873600,
+                "id": 10,
+                "watched": false,
+                "notify": "unseen"
+            },
+            {
+                "season_number": 2,
                 "episode_number": 1,
                 "title": "TBA",
                 "air_date": "2027-01-14",
@@ -43047,7 +43117,7 @@
         "title": "Band of Brothers",
         "year": "2001",
         "overview": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/pGzV187ogXzgJrvPRy2YPi29ofH.jpg",
         "directory_path": "",
         "genres": [
             "Drama",
@@ -74090,7 +74160,7 @@
             "Drama"
         ],
         "rating": "3",
-        "tmdb_rating": 8.2,
+        "tmdb_rating": 8.1,
         "status": "Ended",
         "episodes": [
             {
@@ -127035,7 +127105,7 @@
         "title": "Hellsing: The Dawn",
         "year": "2011",
         "overview": "Hellsing agents Alucard and young Walter, the resourceful Hellsing family butler, are sent to Nazi-occupied Europe in 1944 to stop the Nazis' attempt to create a vampire army.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/mr41cFATdfFoJFWWxRFk0S7Jzbt.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/yvkbHljo73FPluJnN85xzqnWKTB.jpg",
         "directory_path": "",
         "genres": [
             "Animation",
@@ -127252,7 +127322,7 @@
             "Drama"
         ],
         "rating": 4,
-        "tmdb_rating": 7.3,
+        "tmdb_rating": 7.2,
         "status": "Ended",
         "episodes": [
             {
@@ -127571,7 +127641,7 @@
         "title": "Loki",
         "year": "2021",
         "overview": "After stealing the Tesseract during the events of \u201cAvengers: Endgame,\u201d an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a \u201ctime variant\u201d or help fix the timeline and stop a greater threat.",
-        "cover_image": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+        "cover_image": "https://image.tmdb.org/t/p/w500/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
         "directory_path": "",
         "genres": [
             "Drama",
@@ -165165,7 +165235,7 @@
             "Mystery"
         ],
         "rating": null,
-        "tmdb_rating": 7.6,
+        "tmdb_rating": 7.5,
         "status": "Continuing",
         "episodes": [
             {
